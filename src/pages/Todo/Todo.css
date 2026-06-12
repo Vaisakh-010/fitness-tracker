@@ -1,0 +1,259 @@
+.todo-container {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 30px;
+
+  padding: 30px;
+  min-height: calc(100vh - 80px);
+
+  background: #f4f7fc;
+}
+
+/* Banner */
+
+.todo-banner {
+  position: relative;
+  overflow: hidden;
+
+  border-radius: 24px;
+
+  min-height: 600px;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.todo-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.todo-banner::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.75));
+}
+
+.todo-overlay {
+  position: absolute;
+
+  bottom: 40px;
+  left: 40px;
+
+  color: white;
+  z-index: 2;
+}
+
+.todo-overlay h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.todo-overlay p {
+  max-width: 500px;
+  line-height: 1.7;
+}
+
+/* Content */
+
+.todo-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Stats */
+
+.todo-stats-card {
+  display: flex;
+  justify-content: space-around;
+
+  background: linear-gradient(135deg, #10b981, #06b6d4);
+
+  color: white;
+
+  padding: 25px;
+  border-radius: 20px;
+}
+
+.todo-stats-card h3 {
+  margin-bottom: 10px;
+}
+
+.todo-stats-card p {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* Add Task */
+
+.add-todo-card,
+.todo-list-card {
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.add-todo-card h2,
+.todo-list-card h2 {
+  margin-bottom: 20px;
+}
+
+.todo-input-group {
+  display: flex;
+  gap: 10px;
+}
+
+.todo-input-group input {
+  flex: 1;
+
+  padding: 12px;
+
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.todo-input-group button {
+  border: none;
+
+  padding: 12px 20px;
+
+  border-radius: 10px;
+
+  background: #10b981;
+  color: white;
+
+  cursor: pointer;
+}
+
+/* Todo Item */
+
+.todo-card-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px;
+
+  border-radius: 12px;
+
+  background: #f8fafc;
+
+  margin-bottom: 12px;
+}
+
+.todo-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.todo-left h4 {
+  margin: 0;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+
+  border: none;
+
+  padding: 8px 12px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+}
+
+.empty-text {
+  color: #777;
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+  .todo-container {
+    grid-template-columns: 1fr;
+  }
+
+  .todo-banner {
+    min-height: 400px;
+  }
+}
+
+@media (max-width: 576px) {
+  .todo-container {
+    padding: 15px;
+  }
+
+  .todo-input-group {
+    flex-direction: column;
+  }
+
+  .todo-overlay {
+    left: 20px;
+    bottom: 20px;
+  }
+
+  .todo-overlay h1 {
+    font-size: 28px;
+  }
+
+  .todo-card-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+.date-card {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+
+  color: white;
+
+  padding: 20px;
+  border-radius: 20px;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.date-card h3 {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.date-card p {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.todo-date {
+  display: block;
+  margin-top: 5px;
+  color: #6b7280;
+  font-size: 12px;
+}
+body.dark-theme .add-todo-card {
+  color: rgb(0, 0, 0);
+}
+body.dark-theme .todo-list-card {
+  color: rgb(0, 0, 0);
+}
+body.dark-theme .todo-card-item {
+  color: rgb(0, 0, 0);
+}
+.todo-date {
+  display: flex;
+  align-items: center;
+}

@@ -1,0 +1,239 @@
+.weight-container {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 30px;
+
+  padding: 30px;
+  min-height: calc(100vh - 80px);
+
+  background: #f4f7fc;
+}
+
+/* Banner */
+
+.weight-banner {
+  position: relative;
+
+  overflow: hidden;
+
+  border-radius: 24px;
+
+  min-height: 600px;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.weight-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.weight-banner::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.75));
+}
+
+.weight-overlay {
+  position: absolute;
+
+  left: 40px;
+  bottom: 40px;
+
+  color: white;
+  z-index: 2;
+}
+
+.weight-overlay h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.weight-overlay p {
+  max-width: 500px;
+  line-height: 1.7;
+}
+
+/* Right Side */
+
+.weight-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Date Card */
+
+.date-card {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+
+  color: white;
+
+  padding: 20px;
+
+  border-radius: 20px;
+}
+
+.date-card p {
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+/* Stats */
+
+.weight-stats-card {
+  display: flex;
+  justify-content: space-around;
+
+  background: linear-gradient(135deg, #10b981, #06b6d4);
+
+  color: white;
+
+  padding: 25px;
+
+  border-radius: 20px;
+}
+
+.weight-stats-card p {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Cards */
+
+.add-weight-card,
+.weight-list-card {
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.weight-input-group {
+  display: flex;
+  gap: 10px;
+}
+
+.weight-input-group input {
+  flex: 1;
+
+  padding: 14px;
+
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.weight-input-group button {
+  border: none;
+
+  background: #10b981;
+  color: white;
+
+  padding: 14px 20px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+}
+
+/* History Item */
+
+.weight-item-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: #f8fafc;
+
+  padding: 15px;
+
+  border-radius: 12px;
+
+  margin-bottom: 12px;
+}
+
+.weight-item-card h4 {
+  margin-bottom: 5px;
+}
+
+.weight-item-card small {
+  color: #64748b;
+}
+
+.delete-btn {
+  border: none;
+
+  background: #ef4444;
+  color: white;
+
+  padding: 8px 12px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+}
+
+.empty-text {
+  color: #777;
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+  .weight-container {
+    grid-template-columns: 1fr;
+  }
+
+  .weight-banner {
+    min-height: 400px;
+  }
+}
+
+@media (max-width: 576px) {
+  .weight-container {
+    padding: 15px;
+  }
+
+  .weight-input-group {
+    flex-direction: column;
+  }
+
+  .weight-overlay {
+    left: 20px;
+    bottom: 20px;
+  }
+
+  .weight-overlay h1 {
+    font-size: 28px;
+  }
+
+  .weight-stats-card {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .weight-item-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+body.dark-theme .add-weight-card {
+  color: rgb(0, 0, 0);
+}
+body.dark-theme .weight-list-card {
+  color: rgb(0, 0, 0);
+}
+.sm {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}

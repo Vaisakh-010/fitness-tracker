@@ -1,38 +1,107 @@
-.App {
-  text-align: center;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  background: #f4f6f9;
+  font-family: Arial, sans-serif;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+button {
+  background: #007bff;
+  color: white;
+
+  border: none;
+  padding: 10px 15px;
+
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .todo-input,
+  .weight-input {
+    flex-direction: column;
+  }
+
+  .todo-item,
+  .weight-item {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
   }
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+body.dark-theme {
+  background: #0f172a;
   color: white;
 }
+/* 
+body.dark-theme .card,
+body.dark-theme .todo-list-card,
+body.dark-theme .habit-list-card,
+body.dark-theme .bmi-form-card,
+body.dark-theme .weight-list-card {
+  background: #1e293b;
+  color: white;
+} */
 
-.App-link {
-  color: #61dafb;
+body.dark-theme input {
+  background: #334155;
+  color: rgb(0, 0, 0);
+  border-color: #475569;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+body.dark-theme .dashboard-container,
+body.dark-theme .habit-container,
+body.dark-theme .todo-container,
+body.dark-theme .bmi-container,
+body.dark-theme .weight-container {
+  background: #000000;
+}
+/* Text */
+
+body.dark-theme h1,
+/* body.dark-theme h2, */
+body.dark-theme h3,
+/* body.dark-theme h4 */
+/* body.dark-theme p, */
+body.dark-theme span {
+  color: rgb(255, 255, 255);
+}
+body.dark-theme input {
+  background: #334155;
+  color: white;
+  border: 1px solid #475569;
+}
+
+body.dark-theme input::placeholder {
+  color: #cbd5e1;
+}
+body.dark-theme .footer {
+  background: #020617;
+}
+
+body.dark-theme .footer-section p,
+body.dark-theme .footer-bottom {
+  color: #cbd5e1;
+}
+
+body.dark-theme .social-icons a {
+  background: #1e293b;
 }
